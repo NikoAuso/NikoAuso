@@ -2,12 +2,12 @@
 
 <br clear="both">
 
-<h2 align="center">Hi 👋 I'm Nicolò - Full-Stack Web Developer from Jesi, Italy</h2>
+<h2 align="center">Hi 👋 I'm Nicolò - Junior Cyber Security Specialist & Laravel Developer from Jesi, Italy</h2>
 
 ###
 
 <p align="center">
-  I build backend-driven web apps and admin panels - mostly <b>Laravel + Filament + Livewire</b>.
+  I work in <b>cyber security</b>, and I build backend-driven web apps and admin panels - mostly <b>Laravel + Filament + Livewire</b>.
 </p>
 
 ###
